@@ -1,0 +1,19 @@
+# 构建产物
+*.exe
+bin/
+obj/
+*.pdb
+
+# 运行时数据
+logs/
+services.d/*.json
+!services.d/.gitkeep
+
+# 编辑器
+.vs/
+.vscode/
+*.user
+
+# 备份
+*.bak
+*.bak.*

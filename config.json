@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "healthIntervalSec": 5,
+  "staggerMs": 800,
+  "log": {
+    "dir": "%LOCALAPPDATA%\\AutoGuard\\logs"
+  },
+  "restart": {
+    "enabled": true,
+    "maxAttempts": 5,
+    "delaysSec": [
+      5,
+      15,
+      60,
+      120,
+      300
+    ]
+  },
+  "services": []
+}
